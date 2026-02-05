@@ -1,0 +1,23 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>AMS-Dashboard</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+</head>
+<body>
+<div th:replace="fragments/header :: header"/>
+
+<div class="container">
+    <div class="starter-template" style="padding-top: 50px;">
+        <h1>Welcome to our Article Management System Dashboard</h1>
+        <br/>
+        <h2>1. Visit our Providers - You must have ADMIN role <a th:href="@{/provider/list}">Providers</a></h2>
+        <h2>2. Visit our Articles - You must have USER role <a th:href="@{/article/list}">Articles</a></h2>
+        <h2>3. Manage Roles <a th:href="@{/role/list}">Roles</a></h2>
+        <h2>4. Manage User Accounts <a th:href="@{/accounts/list}">User Accounts</a></h2>
+    </div>
+</div>
+
+<div th:replace="fragments/footer :: footer"/>
+</body>
+</html>
